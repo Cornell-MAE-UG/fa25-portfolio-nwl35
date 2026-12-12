@@ -2,7 +2,6 @@
 layout: project
 title: Boeing 737 MAX Ethics Discussion Paper
 description: Engineering Ethics class paper detailing ethical problems with the B737 MAX crashes.
-technologies: [N/A]
 image: /assets/images/4300LionAirB737MAX8.jpg
 ---
 
