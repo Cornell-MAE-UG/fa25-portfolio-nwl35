@@ -11,7 +11,7 @@ image: /assets/images/4300LionAirB737MAX8.jpg
 
 ![Ethiopian 302 Crash]({{"/assets/images/4300Ethiopian302REUTERS.jpg" | relative_url}}){:style="width:500px;"}
 
-The Lion Air Flight 610 and Ethiopian Airlines Flight 302 (pictured above) crashes killed 189 and 157 people respectively and grounded the Boeing 737 MAX worldwide, sparking an intense investigation by the FAA and an ethical debate on what went wrong. Both involved the failure of the MCAS, or Maneuvering Characteristics Augmentation System. MCAS relied on a single Angle of Attack (AoA) sensor and was supposed to maintain the aircraft’s level flight when erroneous reading were detected. MCAS was omitted from manuals and pilot training, and investigators found flaws in Boeing's design and certification and in FAA oversight, including delegation of safety assessments to Boeing.
+The Lion Air Flight 610 (project picture) and Ethiopian Airlines Flight 302 (pictured above) crashes killed 189 and 157 people respectively and grounded the Boeing 737 MAX worldwide, sparking an intense investigation by the FAA and an ethical debate on what went wrong. Both involved the failure of the MCAS, or Maneuvering Characteristics Augmentation System. MCAS relied on a single Angle of Attack (AoA) sensor and was supposed to maintain the aircraft’s level flight when erroneous reading were detected. MCAS was omitted from manuals and pilot training, and investigators found flaws in Boeing's design and certification and in FAA oversight, including delegation of safety assessments to Boeing.
 
 ## **Issues, Scope and Evidence**
 
@@ -34,7 +34,7 @@ Job security, hierarchical culture, information silos, and ambiguous responsibil
 
 The MAX crashes resulted from linked ethical failures in design, disclosure, oversight, and responsibility, in a system where competition, incentives, and delegated oversight let compliance stand in for safety. The 346 deaths were far from unavoidable accidents, and preventing a repeat requires structures that make safety the easiest choice for everyone involved.
 
-## *Works Cited*
+### **Works Cited**
 
 - American Society of Mechanical Engineers. Code of Ethics of Engineers. Policy P-15.7, ASME, 6 Oct. 2021.
 - Office of Inspector General, U.S. Department of Transportation. Weaknesses in FAA's Certification and Delegation Processes Hindered Its - - Oversight of the 737 MAX 8. Report no. AV2021020, U.S. Department of Transportation, 23 Feb. 2021.
