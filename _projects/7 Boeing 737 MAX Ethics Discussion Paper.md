@@ -32,11 +32,16 @@ Job security, hierarchical culture, information silos, and ambiguous responsibil
 
 ## **Conclusion**
 
-Job security, hierarchical culture, information silos, and ambiguous responsibility limited what individuals could do. Solutions therefore must work at individual, organizational, and systemic levels. At an individual level, Boeing needs to provide ethics training on dissent and careful documentation of its new systems. Organizationally, safety boards with authority to halt certification, cross-team information sharing, whistleblower protections, and executive incentives tie into safe aircraft production. Systemic changes include reduced FAA delegation, international certification coordination, and training rules that reflect actual system behavior.
+The MAX crashes resulted from linked ethical failures in design, disclosure, oversight, and responsibility, in a system where competition, incentives, and delegated oversight let compliance stand in for safety. The 346 deaths were far from unavoidable accidents, and preventing a repeat requires structures that make safety the easiest choice for everyone involved.
 
 ## *Works Cited*
 
-American Society of Mechanical Engineers. Code of Ethics of Engineers. Policy P-15.7, ASME, 6 Oct. 2021.
-Office of Inspector General, U.S. Department of Transportation. Weaknesses in FAA's Certification and Delegation Processes Hindered Its Oversight of the 737 MAX 8. Report no. AV2021020, U.S. Department of Transportation, 23 Feb. 2021.
-United States, Congress, House, Committee on Transportation and Infrastructure. Final Committee Report: The Design, Development & Certification of the Boeing 737 MAX. U.S. House of Representatives, Sept. 2020.
-United States, Department of Justice. "Boeing Charged with 737 MAX Fraud Conspiracy and Agrees to Pay over $2.5 Billion." Justice News, 7 Jan. 2021. This release covers the deferred prosecution agreement in United States v. The Boeing Company, no. 4:21-cr-005-O (N.D. Tex. 2021).
+- American Society of Mechanical Engineers. Code of Ethics of Engineers. Policy P-15.7, ASME, 6 Oct. 2021.
+- Office of Inspector General, U.S. Department of Transportation. Weaknesses in FAA's Certification and Delegation Processes Hindered Its - - Oversight of the 737 MAX 8. Report no. AV2021020, U.S. Department of Transportation, 23 Feb. 2021.
+- United States, Congress, House, Committee on Transportation and Infrastructure. Final Committee Report: The Design, Development & Certification of the Boeing 737 MAX. U.S. House of Representatives, Sept. 2020.
+- United States, Department of Justice. "Boeing Charged with 737 MAX Fraud Conspiracy and Agrees to Pay over $2.5 Billion." Justice News, 7 Jan. 2021. 
+
+<style>
+  h2#works-cited + ul { list-style: none; padding-left: 0; }
+  h2#works-cited + ul li { padding-left: 2em; text-indent: -2em; margin-bottom: 0.75em; }
+</style>
