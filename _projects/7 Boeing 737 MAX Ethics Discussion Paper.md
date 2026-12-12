@@ -33,7 +33,7 @@ Job security, hierarchical culture, information silos, and ambiguous responsibil
 
 The MAX crashes resulted from linked ethical failures in design, disclosure, oversight, and responsibility, in a system where competition, incentives, and delegated oversight let compliance stand in for safety. The 346 deaths were far from unavoidable accidents, and preventing a repeat requires structures that make safety the easiest choice for everyone involved.
 
-### **Works Cited**
+## **Works Cited**
 
 - American Society of Mechanical Engineers. Code of Ethics of Engineers. Policy P-15.7, ASME, 6 Oct. 2021.
 - Office of Inspector General, U.S. Department of Transportation. Weaknesses in FAA's Certification and Delegation Processes Hindered Its - - Oversight of the 737 MAX 8. Report no. AV2021020, U.S. Department of Transportation, 23 Feb. 2021.
