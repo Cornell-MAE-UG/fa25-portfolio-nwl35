@@ -1,95 +1,43 @@
 ---
 layout: project
-title: Torque Wrench Analysis - Mechanics of Materials
-description: Class project with CAD, ANSYS FEM Analysis
-technologies: [Python, Autodesk Fusion, ANSYS Workbench]
-image: /assets/images/Title 3270.png
+title: Boeing 737 MAX Ethics Discussion Paper
+description: Engineering Ethics class paper detailing ethical problems with the B737 MAX crashes.
+technologies: [N/A]
+image: /assets/images/4300LionAirB737MAX8.png
 ---
 
+## **Engineering Ethics and the Boeing 737 MAX**
+## **Background**
 
-The final project for my MAE 3270 Mechanics of Engineering Materials class was to design a 3/8" drive torque wrench rated for 50 ft-lb of torque (600 in-lb), required to attain at least 1.0mV/V strain gauge voltage near the drive, fully reversible torque for 10^6 cycles, safety factor of 4 for yield failure, safety factor of 2 for crack growth from an assumed crack depth of 0.04 in, and fatigue stress safety factor of 1.5.
+![Ethiopian 302 Crash]({{"/assets/images/4300Ethiopian302REUTERS.png" | relative_url}}){:style="width:500px;"}
 
+The Lion Air Flight 610 and Ethiopian Airlines Flight 302 (pictured above) crashes killed 189 and 157 people respectively and grounded the Boeing 737 MAX worldwide, sparking an intense investigation by the FAA and an ethical debate on what went wrong. Both involved the failure of the MCAS, or Maneuvering Characteristics Augmentation System. MCAS relied on a single Angle of Attack (AoA) sensor and was supposed to maintain the aircraft’s level flight when erroneous reading were detected. MCAS was omitted from manuals and pilot training, and investigators found flaws in Boeing's design and certification and in FAA oversight, including delegation of safety assessments to Boeing.
 
-## **CAD Model Dimensions**
+## **Issues, Scope and Evidence**
 
-I created an interated design based on a provided base model in Fusion. The model includes a 3/8" drive and location for a strain gauge, in addition to basic components such as the handle and a grip extension to apply the torque from.
+Some main issues here are the MCAS's single-sensor dependency, the omission of MCAS from pilot training, and Boeing's and the FAA's oversight of MCAS reliability and communication. Each reflects a broader pattern, where competitive pressure to market the MAX as a minor 737 derivative narrowed design choices. Financial incentives to avoid simulator training shifted risk to pilots and passengers, who had the least information and power. Delegated oversight let the regulated party help judge its own product.
+MCAS had no backup sensor and could repeat commands without limit (House Committee on Transportation and Infrastructure, Final Committee Report, Sept. 2020). Boeing engineers had discussed whether repeated activation could leave pilots fighting the system, yet the concern was not treated as a hazard. The DOT Inspector General found that FAA certification did not adequately identify MCAS risks (Feb. 2021), and Boeing admitted misleading FAA evaluators (Deferred Prosecution Agreement, Jan. 2021).
 
-![Torque Wrench Dimensions]({{"/assets/images/3270 CAD Dimensions.png" | relative_url}}){:style="width:500px;"}
+## **Assumptions**
 
-Key dimensions:
-- Overall length: 16.36 in
-- Length from force application point to center of drive L: 13.5 in
-- Width h: 1 in
-- Height b: 0.75 in
-- Length from center of drive to strain gauge c: 1 in
-- Grip handle length: 2.36 in (60mm)
+It is difficult to get so far into the nitty-gritty details, so I assume engineers raised concerns about single-sensor dependency that were overruled by schedule and cost pressures, and that FAA staff saw the dependency but felt unable to challenge it. Stakeholders also define core terms differently. Boeing treated safety as system redundancy and transparency as legal disclosure to regulators. The FAA treated safety as regulatory compliance. Victims' families define safety as survivability and transparency as proactive, understandable disclosure to pilots. Under Boeing's definitions the omissions look defensible. Under the families' definitions they are serious ethical failures, and pilots and passengers bore the risk.
 
+## **Ethical Analysis**
 
-## **Material Selection**
+The whole 737 MAX case can be described as a "messy" problem. Technical, organizational, regulatory, and global factors interact, and no single fix resolves them. Yet the messiness does not excuse the failures, which were ethical as well as technical. Relying on one sensor for a system with authority over flight controls, with no cross-check and no limit on repeated commands, accepted a catastrophic risk that engineers had the knowledge to reduce. Treating a foreseeable failure as unlikely is not due care when lives depend on the outcome. Omitting MCAS from manuals and training denied pilots the information they needed to respond. Misleading regulators compounded this. Disclosure that satisfies legal minimums while leaving users unable to act on it is a form of deception, however technically accurate. Compliance and safety are not the same thing. Certifying MCAS as a change to an existing aircraft kept attention on individual components rather than on how pilots and the system interact. Incentives rewarded speed and cost savings for executives and shareholders while harms fell on others. Because responsibility was spread across teams and institutions, each actor could assume someone else was guarding safety. The professional duty to prioritize public safety (ASME Canon 1) outweighs employer loyalty in life-critical systems, and the first crash (along with the 189 lives taken) gave Boeing and the FAA a clear chance to act that was far from fully utilized. 
 
-I chose P4 Tool Steel for the wrench, since it was also in the Tool Steel category and compared with the M42 Tool Steel used in the base model. Also, it was cheaper per lb while still retaining similar strength and material properties to the M42 steel.
+## **Constraints and Solutions**
 
-Material properties:
-- Young's Modulus (E): 29.7e6 psi
-- Tensile Strength: 305 ksi
-- Fracture Toughness (K_IC): 16.7e3 psi*(in)^0.5
-- Fracture Strength: 81.1 ksi for 10^7 cycles
-- Poisson's Ratio: 0.285
+Job security, hierarchical culture, information silos, and ambiguous responsibility limited what individuals could do. Solutions therefore must work at individual, organizational, and systemic levels. At an individual level, Boeing needs to provide ethics training on dissent and careful documentation of its new systems. Organizationally, safety boards with authority to halt certification, cross-team information sharing, whistleblower protections, and executive incentives tie into safe aircraft production. Systemic changes include reduced FAA delegation, international certification coordination, and training rules that reflect actual system behavior.
 
-For the 50ft-lb torque loading, the wrench possesses the following saftety factors:
-- Yield/strength: 63.54 (minimum 4)
-- Crack growth: 8.76 (minimum 2)
-- Fatigue: 16.90 (minimum 1.5)
+## **Conclusion**
 
+Job security, hierarchical culture, information silos, and ambiguous responsibility limited what individuals could do. Solutions therefore must work at individual, organizational, and systemic levels. At an individual level, Boeing needs to provide ethics training on dissent and careful documentation of its new systems. Organizationally, safety boards with authority to halt certification, cross-team information sharing, whistleblower protections, and executive incentives tie into safe aircraft production. Systemic changes include reduced FAA delegation, international certification coordination, and training rules that reflect actual system behavior.
 
-## **Loads and Boundary Conditions, FEM Analysis**
+## *Works Cited*
 
-In the ANSYS software, a 0 displacement condition was applied to the outer faces of the 3/8" drive, and the force was applied at the end of the wrench before the extended grip handle. Force was calculated from the torque/moment, F=M/L.
+American Society of Mechanical Engineers. Code of Ethics of Engineers. Policy P-15.7, ASME, 6 Oct. 2021.
+Office of Inspector General, U.S. Department of Transportation. Weaknesses in FAA's Certification and Delegation Processes Hindered Its Oversight of the 737 MAX 8. Report no. AV2021020, U.S. Department of Transportation, 23 Feb. 2021.
+United States, Congress, House, Committee on Transportation and Infrastructure. Final Committee Report: The Design, Development & Certification of the Boeing 737 MAX. U.S. House of Representatives, Sept. 2020.
+United States, Department of Justice. "Boeing Charged with 737 MAX Fraud Conspiracy and Agrees to Pay over $2.5 Billion." Justice News, 7 Jan. 2021. This release covers the deferred prosecution agreement in United States v. The Boeing Company, no. 4:21-cr-005-O (N.D. Tex. 2021).
 
-![FEM Loads and Boundary Conditions]({{"/assets/images/3270 FEM Loading.png" | relative_url}}){:style="width:500px;"}
-
-
-## **Normal Strain Contours, FEM Analysis**
-
-Pictured are the contours from the normal strain solution.
-
-![Normal Strain]({{"/assets/images/3270 Normal Strain ANSYS.png" | relative_url}}){:style="width:500px;"}
-
-
-## **Maximum Principal Stress, FEM Analysis**
-
-Pictured are the contours from the maximum principal stress solution.
-
-![Max Principal Stress]({{"/assets/images/3270 Max Principal Stress ANSYS.png" | relative_url}}){:style="width:500px;"}
-
-
-## **FEM Results Summary**
-
-From the FEM Analysis:
-- Maximum Normal Stress: 55.7 ksi
-- Load Point Deflection: 0.03 in
-- Strain at gauge location: 40 microstrain
-
-From hand calculations:
-- Maximum Normal Stress: 48 ksi
-- Load Point Deflection: 0.02 in
-- Strain at gauge location: 149.64 microstrain
-
-Normal stress differs by 16%
-Load point deflection differs by 33%
-Strain differs by 73% (a lot!)
-
-
-## **Torque Wrench Sensitivity**
-
-From hand calculations, strain gauge output should be 157.13 mV/V.
-
-Using the FEM strain value of 40 microstrain and the output equation output=(1000)(2.1)(strain)(0.5), where 2.1 is the strain gauge factor and 0.5 indicates the half-bridge configuration:
-
-FEM strain output: 42 mV/V, which still exceeds minimum output of 1 mV/V.
-
-## **Strain Gauge Selection**
-
-Using the DwyerOmega SGD-2/350-LY43 would fit the dimensions required of this project. This gauge is a miniature linear pattern, solder pad gauge with carrier length 7.6 mm, carrier width 5.8mm, grid length 2mm, and grid width 2.5mm. Purchase link can be found at https://www.dwyeromega.com/en-us/linear-strain-gages/SGD-LINEAR1-AXIS/p/SGD-2-350-LY43.
-
-![Strain Gauge]({{"/assets/images/3270 Strain gauge.png" | relative_url}}){:style="width:125px;"}
