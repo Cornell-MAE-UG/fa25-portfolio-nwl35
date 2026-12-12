@@ -2,7 +2,6 @@
 layout: project
 title: System Dynamics RC Car
 description: ODE analysis of an RC car
-technologies: [Differential Equations]
 image: /assets/images/3260 Title.jpg
 ---
 

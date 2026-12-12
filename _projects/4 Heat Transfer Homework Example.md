@@ -2,7 +2,6 @@
 layout: project
 title: Heat Transfer Homework Example
 description: Generic Heat Transfer homework
-technologies: [Heat Transfer]
 image: /assets/images/3240 portfolio.png
 ---
 
