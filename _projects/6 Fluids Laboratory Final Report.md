@@ -25,3 +25,6 @@ Some additional figures are the taper and twist of the blade. The taper is unifo
 ![Taper]({{"/assets/images/4272taper.png" | relative_url}}){:style="width:500px;"}
 ![Twist]({{"/assets/images/4272twist.png" | relative_url}}){:style="width:500px;"}
 ![Power coefficient vs TSR]({{"/assets/images/4272powercoeff.png" | relative_url}}){:style="width:500px;"}
+
+## **Final Report**
+[The final report is attached here: *MAE 4272 Group 21 Final Report*]({{ "/assets/MAE 4272 Blade Design Final Report – Group 21.pdf" | relative_url }})
