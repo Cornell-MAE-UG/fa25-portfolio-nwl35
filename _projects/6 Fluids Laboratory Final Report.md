@@ -3,7 +3,7 @@ layout: project
 title: Fluids Laboratory Wind Turbine Blade Design
 description: Class project with CAD, XFOIL wind turbine blade analysis
 technologies: [Fusion, XFOIL, Python]
-image: /assets/images/Title 3270.png
+image: /assets/images/4272bladecad.png
 ---
 ## **Project Overview**
 
